@@ -11019,6 +11019,22 @@
 },
 "t": 1.555
 },
+"MLB5689982233": {
+"br": 67.11,
+"br_depois": 16.01,
+"conferir": true,
+"forca": 0.795,
+"foto": "870249-MLB121808516598_122026",
+"guarda": -25.62,
+"modo": "conservadora",
+"motivo": "sem outras fotos da peça para conferir",
+"mudou": 0.069,
+"prova": {
+"n": 0,
+"q1": null
+},
+"t": 0.093
+},
 "MLB6398535928": {
 "br": 42.71,
 "br_depois": 0.59,
@@ -22066,5 +22082,32 @@
 "q1": 10.1
 },
 "t": 3.571
+},
+"MLB8141598434": {
+"br": 25.05,
+"conferir": true,
+"foto": "936630-MLB123644725147_122026",
+"guarda": 13.69,
+"modo": "manter",
+"motivo": "peça pintada da cor do carro",
+"t": 0.019
+},
+"MLB8141629460": {
+"br": 20.33,
+"conferir": true,
+"foto": "724221-MLB123644995733_122026",
+"guarda": 18.88,
+"modo": "manter",
+"motivo": "peça pintada da cor do carro",
+"t": 0.025
+},
+"MLB8141646798": {
+"br": 47.12,
+"conferir": true,
+"foto": "705501-MLB123644314235_122026",
+"guarda": 26.2,
+"modo": "manter",
+"motivo": "peça pintada da cor do carro",
+"t": 0.032
 }
 }
